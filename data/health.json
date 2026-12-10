@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T11:22:41.786602+02:00",
+ "generated_at": "2026-12-11T00:52:17.156621+02:00",
  "state_exists": true,
- "state_updated_at": "2026-12-10T09:15:00+02:00",
- "state_age_hours": 2.1,
+ "state_updated_at": "2026-12-10T19:27:49+02:00",
+ "state_age_hours": 5.4,
  "stale": false,
  "links": [
   {
@@ -19,7 +19,7 @@
   {
    "url": "https://www.youtube.com/shorts/4m2fnd4eyzc",
    "platform": "youtube",
-   "status": "ok"
+   "status": "gone"
   }
  ],
  "note": ""
