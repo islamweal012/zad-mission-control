@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0b">
+<title>زاد في دقيقة — مختبر الموشن جرافيكس</title>
+<meta name="description" content="حالة كل تقنية موشن جرافيكس: اتقريت، اتجربت، عدّت الشيك ليست، مستخدمة — ونتائج فحص كل فيديو بالأرقام.">
+<link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  .lab-main { max-width: 1080px; margin: 0 auto; padding: 18px 16px 60px; }
+  .lab-intro { background: var(--panel); border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 16px 18px; margin-bottom: 22px; }
+  .lab-intro p { margin: 0 0 8px; color: var(--muted); }
+  .lab-intro p:last-child { margin-bottom: 0; }
+  .lab-intro a { color: var(--gold-soft); }
+  .lab-sec { margin-bottom: 30px; }
+  .lab-sec h2 { font-size: 1.05rem; margin: 0 0 4px; }
+  .lab-sec .sec-note { color: var(--muted-2); font-size: .82rem; margin: 0 0 12px; }
+  .tbl-wrap { overflow-x: auto; border: 1px solid var(--line-soft); border-radius: var(--radius); background: var(--panel); }
+  table.lab { width: 100%; border-collapse: collapse; font-size: .86rem; min-width: 620px; }
+  table.lab th { text-align: right; font-weight: 600; color: var(--gold-soft); padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; font-size: .8rem; }
+  table.lab td { padding: 10px 12px; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+  table.lab tr:last-child td { border-bottom: 0; }
+  table.lab td.name { font-weight: 600; }
+  table.lab td.src { color: var(--muted); font-size: .78rem; direction: ltr; text-align: right; }
+  .st { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: .74rem; white-space: nowrap; border: 1px solid; }
+  .st-read { color: #9bb8ff; border-color: rgba(155,184,255,.35); background: rgba(155,184,255,.10); }
+  .st-tried { color: var(--warn); border-color: rgba(240,180,41,.35); background: rgba(240,180,41,.10); }
+  .st-pass { color: var(--ok); border-color: rgba(62,207,142,.35); background: rgba(62,207,142,.10); }
+  .st-used { color: var(--gold-soft); border-color: var(--line); background: var(--gold-dim); }
+  .st-rej { color: var(--bad); border-color: rgba(239,91,91,.35); background: rgba(239,91,91,.10); }
+  .rtl-no { color: var(--bad); font-size: .78rem; }
+  .rtl-cond { color: var(--warn); font-size: .78rem; }
+  .rtl-ok { color: var(--muted-2); font-size: .78rem; }
+  .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 12px 0; }
+  .metric { background: var(--panel-2); border: 1px solid var(--line-soft); border-radius: 12px; padding: 10px 12px; }
+  .metric .k { display: block; color: var(--muted-2); font-size: .72rem; }
+  .metric .v { font-size: 1.05rem; font-weight: 700; direction: ltr; unicode-bidi: isolate; }
+  .metric .v.bad { color: var(--bad); }
+  .metric .v.ok { color: var(--ok); }
+  .gates { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+  .gate { font-size: .74rem; padding: 2px 8px; border-radius: 8px; border: 1px solid var(--line-soft); color: var(--muted); }
+  .gate.pass { color: var(--ok); border-color: rgba(62,207,142,.3); }
+  .gate.fail { color: var(--bad); border-color: rgba(239,91,91,.35); }
+  .res-card { background: var(--panel); border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; }
+  .res-card h3 { margin: 0; font-size: .95rem; }
+  .res-card .when { color: var(--muted-2); font-size: .76rem; }
+  ul.flags { margin: 8px 0 0; padding-inline-start: 18px; color: var(--warn); font-size: .8rem; }
+  .trial { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+  .trial h3 { margin: 0 0 2px; font-size: .95rem; }
+  .ba { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
+  .ba .box { background: var(--panel-2); border: 1px solid var(--line-soft); border-radius: 12px; padding: 10px 12px; font-size: .82rem; }
+  .ba .box b { display: block; color: var(--gold-soft); font-size: .78rem; margin-bottom: 4px; }
+  .ba .box > div { direction: ltr; unicode-bidi: isolate; text-align: right; }
+  .ba code { display: block; font-size: .74rem; color: var(--muted); word-break: break-all; }
+  .empty-lab { color: var(--muted); background: var(--panel); border: 1px dashed var(--line-soft); border-radius: var(--radius); padding: 18px; }
+  .foot a { color: var(--gold-soft); }
+  @media (max-width: 640px) { .ba { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="mark" aria-hidden="true">ز</div>
+    <div class="brand-text">
+      <h1>مختبر الموشن جرافيكس</h1>
+      <p class="sub">حالة كل تقنية ونتيجة فحص كل فيديو</p>
+    </div>
+  </div>
+  <div class="topmeta">
+    <span class="chip" id="chip-updated" hidden></span>
+    <a class="chip" href="index.html">اللوحة الرئيسية</a>
+  </div>
+</header>
+
+<main class="lab-main">
+
+  <section class="lab-intro">
+    <p><strong>الملفات:</strong> كل رقم في الصفحة دي جاي من <code>data/lab.json</code> — مفيش رقم مكتوب بالإيد في الـHTML. الملف بيتولّد من <code>lab/run_lab.py</code> اللي بيشغّل أداتي القياس على الفيديو النهائي.</p>
+    <p><strong>القياس:</strong> بوابة المكتبة هي المرجع — <a href="https://github.com/islamweal012/zad-fi-daqqa/blob/main/library/checklist.md">library/checklist.md</a> · <a href="https://github.com/islamweal012/zad-fi-daqqa/blob/main/library/checklist.pdf">checklist.pdf</a>. التقنيات نفسها في <a href="https://github.com/islamweal012/zad-fi-daqqa/blob/main/lab/techniques.md">lab/techniques.md</a>.</p>
+    <p><strong>قاعدة عربية:</strong> أي قاعدة typography من الريبوهات (تضييق المسافات، تفكيك الكلمة لحروف، caps متباعد) مرفوضة على النص العربي لأنها بتكسر وصل الحروف والتشكيل.</p>
+  </section>
+
+  <section class="lab-sec">
+    <h2>التقنيات</h2>
+    <p class="sec-note">الحالة معناها: اتقريت ← اتجربت ← عدّت الشيك ليست ← مستخدمة في فيديو.</p>
+    <div class="tbl-wrap">
+      <table class="lab">
+        <thead><tr><th>التقنية</th><th>المصدر</th><th>عربي/RTL</th><th>الحالة</th><th>ملاحظة</th></tr></thead>
+        <tbody id="tech-body"><tr><td colspan="5" class="empty-lab">بيقرا…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="lab-sec">
+    <h2>نتائج الفحص</h2>
+    <p class="sec-note">لكل فيديو: الطول، الصوت، طول الكارت الأخير، الفريمات المتجمدة، وحكم البوابات.</p>
+    <div id="results"><div class="empty-lab">بيقرا…</div></div>
+  </section>
+
+  <section class="lab-sec">
+    <h2>تجربة حقيقية</h2>
+    <p class="sec-note">تقنية واحدة، مقطع تجربة، وقياس قبل وبعد.</p>
+    <div id="trials"></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>البيانات: <code>data/lab.json</code></span>
+  <span id="foot-read" class="foot-dim"></span>
+</footer>
+
+<script src="assets/lab.js"></script>
+</body>
+</html>

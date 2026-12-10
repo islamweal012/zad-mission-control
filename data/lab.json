@@ -1,0 +1,339 @@
+{
+ "schema_version": 1,
+ "updated_at": "2026-12-10T04:02:41+02:00",
+ "channel": "زاد في دقيقة",
+ "note": "بيتولّد بـ lab/run_lab.py — مفيش رقم مكتوب بالإيد هنا.",
+ "techniques": [
+  {
+   "id": "t01",
+   "name": "القطع على الحركة",
+   "source": "motionmaxxing · transitions.md T1",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "القطعة بتحصل والفريم في أقصى سرعته."
+  },
+  {
+   "id": "t02",
+   "name": "القطع بحمل جسم",
+   "source": "motionmaxxing · T2",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "نفس العنصر في نفس المكان على جنبتي القطعة."
+  },
+  {
+   "id": "t03",
+   "name": "التأثير يبقى المشهد اللي بعده",
+   "source": "motionmaxxing · T3",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "اللي خلّص المشهد بيكبر ويبقى أرضية اللي بعده."
+  },
+  {
+   "id": "t04",
+   "name": "استبدال الحاوية",
+   "source": "motionmaxxing · T4",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "الكارت بيقفل ٩٪ وبعدها حاوية جديدة في فريم واحد."
+  },
+  {
+   "id": "t05",
+   "name": "غطسة رمادي لتبديل المزاج",
+   "source": "motionmaxxing · T5",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "٤ فريمات رمادي مسطح بتخفي التحول فاتح↔غامق."
+  },
+  {
+   "id": "t06",
+   "name": "قطع مطابق للبلور",
+   "source": "motionmaxxing · T6",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "الخروج مبلور والدخول أبلور، فالقطعة تختفي."
+  },
+  {
+   "id": "t07",
+   "name": "مسحة تبدأ في A وتخلص في B",
+   "source": "motionmaxxing · T7",
+   "rtl": "cond",
+   "status": "اتقريت",
+   "note": "ينفع، بس اتجاه المسحة لازم يقلب مع RTL."
+  },
+  {
+   "id": "t08",
+   "name": "مسحة قناع عبر الحروف",
+   "source": "motionmaxxing · T8",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "القناع بيقص السطر؛ القص مش بيباعد حروف."
+  },
+  {
+   "id": "t09",
+   "name": "مسحة سلم/بلوكات",
+   "source": "motionmaxxing · T9",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "تقدم بخطوات شبكية كاملة من غير تنعيم."
+  },
+  {
+   "id": "t10",
+   "name": "إذابة بكسل/موزاييك",
+   "source": "motionmaxxing · T10",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "خلايا صلبة بتغطية متدرجة، مش شفافية."
+  },
+  {
+   "id": "t11",
+   "name": "زووم جوه تفصيلة في اللوجو",
+   "source": "motionmaxxing · T11",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "الكاميرا تدخل تفصيلة لحد ما تبقى السطح اللي بعده."
+  },
+  {
+   "id": "t12",
+   "name": "رجوع بكاميرا مع سناب",
+   "source": "motionmaxxing · T12",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "كشف بالرجوع: مكبّر ثم سناب فريم واحد ثم استقرار."
+  },
+  {
+   "id": "t13",
+   "name": "مدد الحركة المقيسة",
+   "source": "motionmaxxing · motion.md R1.1",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "ترانسليت ١٢ فريم، أوباسيتي ٦، بلور ٧، خروج ١٣–١٤."
+  },
+  {
+   "id": "t14",
+   "name": "الهبوط بيتباطأ والخروج بيتسارع",
+   "source": "motionmaxxing · R1.3–R1.5",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "٥٨٪ من الهبوط ease-out و٣٧٪ من الخروج ease-in."
+  },
+  {
+   "id": "t15",
+   "name": "أوفرشوت نادر ومتأخر وصغير",
+   "source": "motionmaxxing · R1.10",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "٨.٨٪ من الحركات بس، وقمتها بعد ٣٥٪ من المدة."
+  },
+  {
+   "id": "t16",
+   "name": "تتابع ١–٣ فريم مع تراكب",
+   "source": "motionmaxxing · R1.8",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "فجوات غير منتظمة وكل حركة أطول من الفجوة."
+  },
+  {
+   "id": "t17",
+   "name": "مفيش فريم ميت",
+   "source": "motionmaxxing · R1.12",
+   "rtl": "ok",
+   "status": "اتجربت",
+   "note": "القياس أثبت إن الفيلم ساكن: ٨ وقفات متجمدة وحركة ٠.٥/٢٥٥ مقابل ٦.٨ للمدى البشري. التقنية لسه مش مطبقة."
+  },
+  {
+   "id": "t18",
+   "name": "سقف كارت النهاية ١.٤ ث",
+   "source": "motionmaxxing · close.md R2.0 / بوابة G3",
+   "rtl": "ok",
+   "status": "عدّت الشيك ليست",
+   "note": "قبل: وقفة ٢.٥٧ ث وفشل G3. بعد القص عند ٦٦.٨ ث: ٠.٩٧ ث وG3 عدّت."
+  },
+  {
+   "id": "t19",
+   "name": "كلمة كاملة بدل الكتابة حرف حرف",
+   "source": "motionmaxxing · type.md 0.4",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "الكتابة حرف حرف ممنوعة على العنوان."
+  },
+  {
+   "id": "t20",
+   "name": "إيقاع بداية الكلمات",
+   "source": "motionmaxxing · type.md R2.2",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "٠.٠٧–٠.١٢ ث للهوك، ٠.١٢–٠.٢٠ للعنوان، فجوات غير منتظمة."
+  },
+  {
+   "id": "t21",
+   "name": "حل البلور في المكان",
+   "source": "motionmaxxing · type.md 3.4",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "بلور ٨→٠ في ٤ فريم للكلمة، من غير حركة."
+  },
+  {
+   "id": "t22",
+   "name": "كلمة مكبّرة تصغر",
+   "source": "motionmaxxing · type.md 3.3",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "كلمة الأطروحة تدخل ١.٤–١.٩x وتستقر، مرة واحدة."
+  },
+  {
+   "id": "t23",
+   "name": "تضييق المسافات بين الحروف",
+   "source": "motionmaxxing · type.md جدول ١",
+   "rtl": "no",
+   "status": "مرفوضة",
+   "note": "−١.٥٪…−٥.٥٪ em على اللاتيني. على العربي بتكسر وصل الحروف والتشكيل."
+  },
+  {
+   "id": "t24",
+   "name": "تفكيك الكلمة لحروف",
+   "source": "motionmaxxing · type.md 3.5",
+   "rtl": "no",
+   "status": "مرفوضة",
+   "note": "حروف بتظهر واحد واحد جوه الكلمة = وصل الحروف بيتكسر."
+  },
+  {
+   "id": "t25",
+   "name": "لافتات CAPS متباعدة",
+   "source": "motionmaxxing · type.md (case)",
+   "rtl": "no",
+   "status": "مرفوضة",
+   "note": "مفيش كابيتال في العربي، والتتبيع بيكسر الشكل."
+  },
+  {
+   "id": "t26",
+   "name": "شريط لون بيمشي على الكلمة",
+   "source": "motionmaxxing · type.md 3.8",
+   "rtl": "cond",
+   "status": "اتقريت",
+   "note": "ينفع كحياة على وقفة، بشرط يعدّي على الكلمة ككتلة."
+  },
+  {
+   "id": "t27",
+   "name": "تطبيع الصوت −١٤ LUFS / −١ dBTP",
+   "source": "motionmaxxing · mix.py",
+   "rtl": "ok",
+   "status": "عدّت الشيك ليست",
+   "note": "الفيلم كان −١٤.٦/−١.٢؛ بعد mix.py: −١٣.٩/−١.٠."
+  },
+  {
+   "id": "t28",
+   "name": "ducking ٩ dB تحت الكلام",
+   "source": "motionmaxxing · mix.py --duck",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "إنفيلوب من مناطق الكلام نفسها، مش تخمين."
+  },
+  {
+   "id": "t29",
+   "name": "قياس النهاية: LUFS/TP/سكوت/قطعات على صوت",
+   "source": "motionmaxxing · look.py",
+   "rtl": "ok",
+   "status": "اتجربت",
+   "note": "شغّال على فيديو رجب: كشف سكوت ٢.٧٤ ث في الآخر و٦٤.٣٤–٦٥.٧٣ ث جوّه."
+  },
+  {
+   "id": "t30",
+   "name": "مكتبة مؤثرات CC0 حقيقية",
+   "source": "motion-graphics · sound-effects",
+   "rtl": "cond",
+   "status": "اتقريت",
+   "note": "١١٠ ملف في ١٣ فئة. سؤال مفتوح: riser/impact/bed مسموحين ولا الدوسة والكليك بس؟"
+  },
+  {
+   "id": "t31",
+   "name": "CREDITS للأصوات",
+   "source": "motion-graphics · sound-effects",
+   "rtl": "ok",
+   "status": "اتقريت",
+   "note": "سطر لكل صوت مستخدم مع مصدره، جاهز للوصف."
+  }
+ ],
+ "trials": [
+  {
+   "id": "t18",
+   "technique": "سقف كارت النهاية ١.٤ ثانية",
+   "video": "rajab_v4.mp4",
+   "before": {
+    "clip": "lab/trials/rajab-endcard-before.mp4",
+    "end_hold": 2.57,
+    "gate": "G3 FAIL"
+   },
+   "after": {
+    "clip": "lab/trials/rajab-endcard-after.mp4",
+    "end_hold": 0.97,
+    "gate": "G3 PASS",
+    "command": "ffmpeg -i rajab_v4.mp4 -t 66.80 -c copy rajab_trim.mp4"
+   },
+   "verdict": "عدّت — القص عند ٦٦.٨ ث بينزّل الوقفة من ٢.٥٧ لـ٠.٩٧ ثانية من غير أي إعادة رندر."
+  }
+ ],
+ "results": [
+  {
+   "date": "2026-12-10T04:02:41+02:00",
+   "label": "رجب v4 (المنشور)",
+   "file": "rajab_v4-f73bf0ce.mp4",
+   "duration": 68.57,
+   "resolution": "1080x1920",
+   "fps": 30.0,
+   "size_mb": 15.01,
+   "cuts": 2,
+   "final_shot_start": 60.67,
+   "final_shot_len": 7.9,
+   "end_hold": 2.57,
+   "longest_static": 5.3,
+   "frozen_stretches": [
+    "1.53-2.23s (0.70s)",
+    "2.23-3.37s (1.13s)",
+    "5.20-5.97s (0.77s)",
+    "5.97-6.67s (0.70s)",
+    "12.77-13.43s (0.67s)",
+    "53.53-54.13s (0.60s)",
+    "60.67-65.97s (5.30s)",
+    "65.97-68.57s (2.60s)"
+   ],
+   "lufs": -14.6,
+   "lra": 5.5,
+   "true_peak": -1.2,
+   "cuts_on_sound": 1,
+   "cuts_total": 2,
+   "motion_mean": 0.5,
+   "flags": [
+    "silent tail 2.74 s at the end (> 0.5 s): the music ends early or the file is longer than the track; refit it (voice.py music-fit) or end the picture sooner",
+    "digital-silence dropouts inside the film: 64.34-65.73 s"
+   ],
+   "gates": [
+    {
+     "id": "G0",
+     "name": "render exists",
+     "status": "PASS",
+     "detail": "duration 68.57 s (not checked: no --expect); audio present"
+    },
+    {
+     "id": "G2",
+     "name": "no empty frame",
+     "status": "PASS",
+     "detail": "no run of > 3 flat frames"
+    },
+    {
+     "id": "G3",
+     "name": "end card hold, CTA share",
+     "status": "FAIL",
+     "detail": "end hold 2.57 s > 1.40 s; final shot 7.90 s = 12 % of the film (<= 25 %)"
+    }
+   ],
+   "gates_pass": false,
+   "look_exit": 0,
+   "mix": {
+    "lufs": -13.9,
+    "true_peak": -1.0
+   },
+   "mix_exit": 0,
+   "mix_file": "out/rajab_v4-f73bf0ce-mix.wav"
+  }
+ ]
+}
