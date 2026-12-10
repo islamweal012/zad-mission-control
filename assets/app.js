@@ -378,6 +378,46 @@
     });
   }
 
+  /* ---------- الفحص الليلي ---------- */
+
+  function renderNightly(data) {
+    var meta = isObj(data.meta) ? data.meta : null;
+    var n = meta && isObj(meta.nightly) ? meta.nightly : null;
+    var banner = $('nightly-banner');
+    var foot = $('foot-nightly');
+    if (!banner || !foot) return;
+    banner.hidden = true;
+    foot.textContent = '';
+
+    if (!n || !n.at) {
+      banner.hidden = false;
+      banner.textContent = 'مفيش فحص ليلي مسجّل لسه — الفحص بيشتغل ١١:٣٠ بالليل.';
+      return;
+    }
+
+    var at = dateOf(n.at);
+    var hours = at ? (Date.now() - at.getTime()) / 3600000 : 0;
+    var links = arr(n.links).filter(isObj);
+    var ok = links.filter(function (l) { return l.status === 'ok'; });
+    var gone = links.filter(function (l) { return l.status === 'gone'; });
+
+    var parts = ['آخر فحص ليلي: ' + fmtDate(n.at)];
+    if (typeof n.state_age_hours === 'number') parts.push('عمر الحالة: ' + n.state_age_hours + ' ساعة');
+    if (links.length) parts.push('لينكات شغالة: ' + ok.length + ' من ' + links.length);
+    foot.textContent = parts.join(' · ');
+
+    if (hours > 30) {
+      banner.hidden = false;
+      banner.textContent = 'الفحص الليلي متأخر: آخر فحص ' + rel(n.at) + '. مش مضمون إن اللوحة دي بتتقرا كل ليلة.';
+    } else if (n.stale === true) {
+      banner.hidden = false;
+      banner.textContent = 'الحالة قديمة: آخر تحديث حقيقي للخط ' + rel(n.state_updated_at || data.updated_at) + '. الفحص الليلي شغال، بس مفيش حاجة جديدة مكتوبة — اللي فوق ده آخر حالة معروفة.';
+    } else if (gone.length) {
+      banner.hidden = false;
+      banner.textContent = 'لينك منشور مش شغال: ' + gone[0].url;
+    }
+  }
+
   /* ---------- الرندر الكامل ---------- */
 
   function render(data) {
@@ -389,6 +429,8 @@
     renderChecklist(data.checklist);
     renderQueue(data.queue);
     renderLog(data.log, team);
+
+    renderNightly(data);
 
     var chip = $('chip-updated');
     if (data.updated_at) {
