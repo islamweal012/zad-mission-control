@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-10T09:15:00+02:00",
+ "updated_at": "2026-12-10T19:27:49+02:00",
  "channel": "زاد في دقيقة",
  "employees": [
   {
@@ -84,7 +84,7 @@
   {
    "label": "المختبر: كل تقنية عندها مقطع تجربة",
    "status": "pending",
-   "note": "١ من ٣١ — الباقي متسجل ومتقري بس"
+   "note": "٧ من ٣١ — الباقي متسجل ومتقري بس"
   }
  ],
  "queue": [
@@ -103,12 +103,17 @@
  ],
  "lab": {
   "techniques": 31,
-  "with_trial_clip": 1,
+  "with_trial_clip": 7,
   "measured_on_video": 2,
   "rejected_arabic": 3,
   "dashboard": "https://islamweal012.github.io/zad-mission-control/lab.html"
  },
  "log": [
+  {
+   "at": "2026-12-10T19:27:49+02:00",
+   "actor": "alfahis",
+   "text": "المختبر: ٧ تقنيات اتجربت على مقاطع تجربة — ٦ عدّت الشيك ليست، وt26 محتاجة معايرة في القياس"
+  },
   {
    "at": "2026-12-10T09:10:00+02:00",
    "actor": "",
