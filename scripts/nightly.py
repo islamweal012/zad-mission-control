@@ -78,7 +78,9 @@ def check_link(url):
             ok = 200 <= resp.status < 300
             return {"url": url, "platform": platform, "status": "ok" if ok else "unknown"}
     except urllib.error.HTTPError as exc:
-        if exc.code in (400, 401, 403, 404, 410):
+        # ٤٠٤/٤١٠ بس معناهم إن الفيديو اتشال. ٤٠٣ أو ٤٢٩ غالبًا حجب مؤقت
+        # مش دليل إن اللينك مات، فبنسجّلها "مش معروف" بدل ما نطلّع إنذار كاذب.
+        if exc.code in (404, 410):
             return {"url": url, "platform": platform, "status": "gone"}
         return {"url": url, "platform": platform, "status": "unknown"}
     except Exception:
