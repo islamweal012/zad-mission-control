@@ -401,15 +401,23 @@
     var ok = links.filter(function (l) { return l.status === 'ok'; });
     var gone = links.filter(function (l) { return l.status === 'gone'; });
 
+    // عمر الحالة بيتحسب دلوقتي من updated_at، مش من الرقم اللي اتخزن وقت الفحص
+    var ageH = null;
+    var upd = dateOf(data.updated_at);
+    if (upd) ageH = Math.round(((Date.now() - upd.getTime()) / 3600000) * 10) / 10;
+
     var parts = ['آخر فحص ليلي: ' + fmtDate(n.at)];
-    if (typeof n.state_age_hours === 'number') parts.push('عمر الحالة: ' + n.state_age_hours + ' ساعة');
+    if (ageH !== null) parts.push('عمر الحالة: ' + ageH + ' ساعة');
+    else if (typeof n.state_age_hours === 'number') parts.push('عمر الحالة: ' + n.state_age_hours + ' ساعة');
     if (links.length) parts.push('لينكات شغالة: ' + ok.length + ' من ' + links.length);
     foot.textContent = parts.join(' · ');
+
+    var staleNow = (ageH !== null && ageH > 30) || n.stale === true;
 
     if (hours > 30) {
       banner.hidden = false;
       banner.textContent = 'الفحص الليلي متأخر: آخر فحص ' + rel(n.at) + '. مش مضمون إن اللوحة دي بتتقرا كل ليلة.';
-    } else if (n.stale === true) {
+    } else if (staleNow) {
       banner.hidden = false;
       banner.textContent = 'الحالة قديمة: آخر تحديث حقيقي للخط ' + rel(n.state_updated_at || data.updated_at) + '. الفحص الليلي شغال، بس مفيش حاجة جديدة مكتوبة — اللي فوق ده آخر حالة معروفة.';
     } else if (gone.length) {
