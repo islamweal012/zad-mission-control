@@ -407,7 +407,7 @@
     if (upd) ageH = Math.round(((Date.now() - upd.getTime()) / 3600000) * 10) / 10;
 
     var parts = ['آخر فحص ليلي: ' + fmtDate(n.at)];
-    if (ageH !== null) parts.push('عمر الحالة: ' + ageH + ' ساعة');
+    if (ageH !== null) parts.push('عمر الحالة: ' + (ageH < 1 ? 'أقل من ساعة' : ageH + ' ساعة'));
     else if (typeof n.state_age_hours === 'number') parts.push('عمر الحالة: ' + n.state_age_hours + ' ساعة');
     if (links.length) parts.push('لينكات شغالة: ' + ok.length + ' من ' + links.length);
     foot.textContent = parts.join(' · ');
