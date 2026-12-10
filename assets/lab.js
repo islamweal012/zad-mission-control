@@ -103,6 +103,20 @@
       var box = el('div', 'trial');
       box.appendChild(el('h3', null, t.technique));
       box.appendChild(el('span', 'when', 'على ' + (t.video || '') + ' · ' + (t.verdict || '')));
+
+      if (t.measure || t.checklist) {
+        if (t.measure) box.appendChild(el('div', 'measure', t.measure));
+        var cl = t.checklist || {};
+        var keys = Object.keys(cl);
+        if (keys.length) {
+          var ul = el('ul', 'checks');
+          keys.forEach(function (k) { ul.appendChild(el('li', null, k + ': ' + cl[k])); });
+          box.appendChild(ul);
+        }
+        wrap.appendChild(box);
+        return;
+      }
+
       var ba = el('div', 'ba');
       ['before', 'after'].forEach(function (k) {
         var b = el('div', 'box');
