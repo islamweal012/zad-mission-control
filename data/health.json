@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-10T11:22:41.786602+02:00",
+ "state_exists": true,
+ "state_updated_at": "2026-12-10T09:15:00+02:00",
+ "state_age_hours": 2.1,
+ "stale": false,
+ "links": [
+  {
+   "url": "https://www.tiktok.com/@zad_fi_daqqa/video/7717469135579516167",
+   "platform": "tiktok",
+   "status": "ok"
+  },
+  {
+   "url": "https://www.facebook.com/reel/1821481365791228/",
+   "platform": "facebook",
+   "status": "unchecked"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/4m2fnd4eyzc",
+   "platform": "youtube",
+   "status": "ok"
+  }
+ ],
+ "note": ""
+}
