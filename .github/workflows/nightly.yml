@@ -41,5 +41,6 @@ jobs:
             echo "مفيش تغيير في الفحص"
           else
             git commit -m "فحص ليلي: $(TZ=Africa/Cairo date +%F)"
+            git pull --rebase --autostash origin main
             git push
           fi
