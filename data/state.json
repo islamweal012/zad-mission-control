@@ -162,10 +162,10 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-12T00:40:55.658319+02:00",
+   "at": "2026-12-13T00:38:29.825343+02:00",
    "state_updated_at": "2026-12-10T19:27:49+02:00",
-   "state_age_hours": 29.2,
-   "stale": false,
+   "state_age_hours": 53.2,
+   "stale": true,
    "links": [
     {
      "url": "https://www.tiktok.com/@zad_fi_daqqa/video/7717469135579516167",
@@ -210,6 +210,15 @@
     "state_updated_at": "2026-12-10T19:27:49+02:00",
     "state_age_hours": 29.2,
     "stale": false,
+    "links_ok": 1,
+    "links_gone": 1
+   },
+   {
+    "date": "2026-12-13",
+    "at": "2026-12-13T00:38:29.825343+02:00",
+    "state_updated_at": "2026-12-10T19:27:49+02:00",
+    "state_age_hours": 53.2,
+    "stale": true,
     "links_ok": 1,
     "links_gone": 1
    }
