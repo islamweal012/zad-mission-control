@@ -162,9 +162,9 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-14T00:39:31.811983+02:00",
+   "at": "2026-12-15T00:50:34.434890+02:00",
    "state_updated_at": "2026-12-10T19:27:49+02:00",
-   "state_age_hours": 77.2,
+   "state_age_hours": 101.4,
    "stale": true,
    "links": [
     {
@@ -227,6 +227,15 @@
     "at": "2026-12-14T00:39:31.811983+02:00",
     "state_updated_at": "2026-12-10T19:27:49+02:00",
     "state_age_hours": 77.2,
+    "stale": true,
+    "links_ok": 1,
+    "links_gone": 1
+   },
+   {
+    "date": "2026-12-15",
+    "at": "2026-12-15T00:50:34.434890+02:00",
+    "state_updated_at": "2026-12-10T19:27:49+02:00",
+    "state_age_hours": 101.4,
     "stale": true,
     "links_ok": 1,
     "links_gone": 1
