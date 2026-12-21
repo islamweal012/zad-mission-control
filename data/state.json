@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-21T13:55:00+02:00",
+ "updated_at": "2026-12-10T19:27:49+02:00",
  "channel": "زاد في دقيقة",
  "employees": [
   {
@@ -162,10 +162,10 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-21T14:21:24.537453+02:00",
-   "state_updated_at": "2026-12-21T13:55:00+02:00",
-   "state_age_hours": 0.4,
-   "stale": false,
+   "at": "2026-12-21T14:19:20.613656+02:00",
+   "state_updated_at": "2026-12-10T19:27:49+02:00",
+   "state_age_hours": 258.9,
+   "stale": true,
    "links": [
     {
      "platform": "youtube",
@@ -173,7 +173,7 @@
      "url": "https://www.youtube.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «صيام رجب: الأيام البيض ٢٢ و٢٣ و٢٤ ديسمبر (١٣–١٥ رجب) | أجر ص» 2026-12-20",
-     "checked_at": "2026-12-21T14:21:24.909506+02:00"
+     "checked_at": "2026-12-21T14:19:20.728434+02:00"
     },
     {
      "platform": "tiktok",
@@ -181,7 +181,7 @@
      "url": "https://www.tiktok.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-     "checked_at": "2026-12-21T14:21:25.006878+02:00"
+     "checked_at": "2026-12-21T14:19:21.017523+02:00"
     },
     {
      "platform": "facebook",
@@ -189,7 +189,7 @@
      "url": "https://www.facebook.com/zadfidaqiqa",
      "status": "ok",
      "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
-     "checked_at": "2026-12-21T14:21:25.957606+02:00"
+     "checked_at": "2026-12-21T14:19:21.274702+02:00"
     },
     {
      "platform": "instagram",
@@ -197,7 +197,7 @@
      "url": "https://www.instagram.com/zadfi_daqqa/",
      "status": "unknown",
      "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-21T14:21:26.869917+02:00"
+     "checked_at": "2026-12-21T14:19:21.630702+02:00"
     }
    ],
    "note": ""
@@ -304,10 +304,10 @@
    },
    {
     "date": "2026-12-21",
-    "at": "2026-12-21T14:21:24.537453+02:00",
-    "state_updated_at": "2026-12-21T13:55:00+02:00",
-    "state_age_hours": 0.4,
-    "stale": false,
+    "at": "2026-12-21T14:19:20.613656+02:00",
+    "state_updated_at": "2026-12-10T19:27:49+02:00",
+    "state_age_hours": 258.9,
+    "stale": true,
     "counts": [
      344,
      364,
@@ -323,7 +323,7 @@
   "items": 344,
   "decisions": 364,
   "errors": 191,
-  "as_of": "2026-12-21T13:55:00+02:00",
+  "as_of": "2026-12-10T19:27:49+02:00",
   "source": "islamweal012/Content-Creation-Infrastructure/Library/counts.md"
  },
  "source": {
@@ -347,6 +347,6 @@
     "url": "https://www.youtube.com/watch?v=5kdPvo7pNkA"
    }
   },
-  "fetched_at": "2026-12-21T14:21:24.537453+02:00"
+  "fetched_at": "2026-12-21T14:19:20.613656+02:00"
  }
 }
