@@ -304,7 +304,11 @@ def write_json(path, data):
 def build_state(old, counts, yt, accounts, now):
     state = dict(old)
     state["schema_version"] = 2
-    state["updated_at"] = counts["updated_at"].isoformat() if counts["updated_at"] else now.isoformat()
+    # updated_at = آخر تحديث للمحتوى المكتوب بإيد الخط (الموظفين/الفيديو/الطابور).
+    # مش بنلمسه عشان اللوحة تفضل تقول الحقيقة عن عمر المحتوى اللي بتعرضه.
+    # اللي بيتحدّث من المصدر كل ليلة هو الأرقام + مصدرها + فحص الحسابات.
+    if not isinstance(state.get("updated_at"), str) or not state["updated_at"].strip():
+        state["updated_at"] = counts["updated_at"].isoformat() if counts["updated_at"] else now.isoformat()
     state["counts"] = {
         "items": counts["items"],
         "decisions": counts["decisions"],
@@ -410,9 +414,9 @@ def main():
     write_json(STATE, state)
     write_json(HEALTH, health)
 
-    print("فحص ليلي %s: عدّاد %d/%d/%d · وقت المصدر %s · عمر %s ساعة · قديمة=%s"
+    print("فحص ليلي %s: عدّاد %d/%d/%d · وقت المصدر %s · عمر المحتوى %s ساعة · قديم=%s"
           % (day, counts["items"], counts["decisions"], counts["errors"],
-             state["updated_at"], age, stale))
+             counts["updated_at"].isoformat() if counts["updated_at"] else "؟", age, stale))
     for account in accounts:
         print("  %-9s %-7s %s" % (account["platform"], account["status"], account["detail"]))
     return 0
