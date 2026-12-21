@@ -418,7 +418,9 @@
     if (unknown.length) parts.push('مش متأكد: ' + unknown.length);
     foot.textContent = parts.join(' · ');
 
-    var staleNow = (ageH !== null && ageH > 30) || n.stale === true;
+    // القدوم بيتقاس من updated_at بتاع الملف نفسه: أول كتابة حقيقية بتشيل الشريط فورًا،
+    // من غير ما نستنى الفحص الليلي الجاي. n.stale بيفضل احتياطي لو الملف مالوش updated_at.
+    var staleNow = ageH !== null ? ageH > 30 : n.stale === true;
 
     if (hours > 30) {
       banner.hidden = false;
