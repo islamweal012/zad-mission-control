@@ -174,18 +174,18 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-21T14:23:34.354696+02:00",
-   "state_updated_at": "2026-12-10T19:27:49+02:00",
-   "state_age_hours": 258.9,
-   "stale": true,
+   "at": "2026-12-22T00:16:42.679955+02:00",
+   "state_updated_at": "2026-12-21T15:38:00+02:00",
+   "state_age_hours": 8.6,
+   "stale": false,
    "links": [
     {
      "platform": "youtube",
      "handle": "@zad_fi_daqqa",
      "url": "https://www.youtube.com/@zad_fi_daqqa",
      "status": "ok",
-     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «صيام رجب: الأيام البيض ٢٢ و٢٣ و٢٤ ديسمبر (١٣–١٥ رجب) | أجر ص» 2026-12-20",
-     "checked_at": "2026-12-21T14:23:34.753161+02:00"
+     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «تربية الأبناء: الطفل اللي بيسكت… غالبًا مش لاقي حد يسمعه | ب» 2026-12-21",
+     "checked_at": "2026-12-22T00:16:43.141115+02:00"
     },
     {
      "platform": "tiktok",
@@ -193,7 +193,7 @@
      "url": "https://www.tiktok.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-     "checked_at": "2026-12-21T14:23:34.886709+02:00"
+     "checked_at": "2026-12-22T00:16:43.297157+02:00"
     },
     {
      "platform": "facebook",
@@ -201,15 +201,15 @@
      "url": "https://www.facebook.com/zadfidaqiqa",
      "status": "ok",
      "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
-     "checked_at": "2026-12-21T14:23:35.336223+02:00"
+     "checked_at": "2026-12-22T00:16:43.546242+02:00"
     },
     {
      "platform": "instagram",
      "handle": "zadfi_daqqa",
      "url": "https://www.instagram.com/zadfi_daqqa/",
      "status": "unknown",
-     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-21T14:23:35.857606+02:00"
+     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 429) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
+     "checked_at": "2026-12-22T00:16:43.722945+02:00"
     }
    ],
    "note": ""
@@ -328,6 +328,21 @@
     "accounts_ok": 3,
     "accounts_gone": 0,
     "accounts_unknown": 1
+   },
+   {
+    "date": "2026-12-22",
+    "at": "2026-12-22T00:16:42.679955+02:00",
+    "state_updated_at": "2026-12-21T15:38:00+02:00",
+    "state_age_hours": 8.6,
+    "stale": false,
+    "counts": [
+     348,
+     395,
+     193
+    ],
+    "accounts_ok": 3,
+    "accounts_gone": 0,
+    "accounts_unknown": 1
    }
   ],
   "sections": {
@@ -362,10 +377,10 @@
   }
  },
  "counts": {
-  "items": 345,
-  "decisions": 364,
-  "errors": 191,
-  "as_of": "2026-12-21T14:21:00+02:00",
+  "items": 348,
+  "decisions": 395,
+  "errors": 193,
+  "as_of": "2026-12-21T23:47:00+02:00",
   "source": "islamweal012/Content-Creation-Infrastructure/Library/counts.md"
  },
  "source": {
@@ -373,9 +388,9 @@
    "repo": "islamweal012/Content-Creation-Infrastructure",
    "path": "Library/counts.md",
    "url": "https://github.com/islamweal012/Content-Creation-Infrastructure/blob/main/Library/counts.md",
-   "sha": "856c12f05c4d3da91b512a377494c32e8d3ad228",
-   "committed_at": "2026-12-21T12:23:26Z",
-   "updated_at": "2026-12-21T14:21:00+02:00",
+   "sha": "4301f2c05e0d04d22c0a810d46a77405357e301b",
+   "committed_at": "2026-12-21T21:48:24Z",
+   "updated_at": "2026-12-21T23:47:00+02:00",
    "updated_at_source": "Library/counts.md"
   },
   "youtube": {
@@ -383,12 +398,12 @@
    "url": "https://www.youtube.com/@zad_fi_daqqa",
    "videos_in_feed": 15,
    "latest_video": {
-    "id": "5kdPvo7pNkA",
-    "title": "صيام رجب: الأيام البيض ٢٢ و٢٣ و٢٤ ديسمبر (١٣–١٥ رجب) | أجر صيام الدهر",
-    "published": "2026-12-20T17:18:45+00:00",
-    "url": "https://www.youtube.com/watch?v=5kdPvo7pNkA"
+    "id": "6QWC5Jb1_fw",
+    "title": "تربية الأبناء: الطفل اللي بيسكت… غالبًا مش لاقي حد يسمعه | بيت أمان ح١",
+    "published": "2026-12-21T19:00:17+00:00",
+    "url": "https://www.youtube.com/watch?v=6QWC5Jb1_fw"
    }
   },
-  "fetched_at": "2026-12-21T14:23:34.354696+02:00"
+  "fetched_at": "2026-12-22T00:16:42.679955+02:00"
  }
 }
