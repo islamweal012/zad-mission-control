@@ -114,3 +114,47 @@ index.html?state=data/example-state.json
 - مفيش تسجيل دخول ولا كتابة من الصفحة. اللي بيكتب الملف هو الخط نفسه.
 
 > الخط: Cairo مدمج جوه `assets/styles.css` بصيغة base64، فمفيش ملفات خط منفصلة ومفيش اعتماد على أي CDN.
+
+## مين بيكتب إيه في `data/state.json`
+
+الملف ليه كاتبان، وكل واحد ليه حتته — والحدود دي محمية في الكود:
+
+| الكاتب | بيكتب | إمتى |
+|---|---|---|
+| **الفحص الليلي** `scripts/nightly.py` | `counts` · `source` · `meta.nightly` · `meta.history` | كل يوم ٢٣:٤٠ القاهرة (GitHub Action) |
+| **حارس السجل** `scripts/write_state_sections.py` | `employees` · `current` · `queue` · `checklist` | وقت الحدث (قرار جديد، فيديو اتغيّر، بند اتعدّل) |
+
+### الفحص الليلي
+
+بيقرا المصدر الحقيقي: `Library/counts.md` من ريبو `islamweal012/Content-Creation-Infrastructure` (الأرقام + وقت تحديثه + الـsha)، وفيد قناة يوتيوب. وبيفحص حسابات المنصات نفسها (القناة/الحساب) مش فيديو واحد. لو المصدر مش مقروء بيفشل (`exit 1`) ومبيكتبش حاجة — مفيش أرقام من غير مصدرها. أي حساب مش مقدر يتحقق منه بيتسجّل `unknown` مع السبب، مفيش `unchecked`.
+
+### الأقسام السردية
+
+مسار واحد بس: `scripts/write_state_sections.py`. بياخد JSON ويحدّث الأقسام الأربعة، وبيرفض:
+
+- قسم من غير `updated_at` صالح أو من غير `note` مكتوب فيها مين كتب وليه،
+- أي مفتاح محجوز (`counts` · `source` · `meta.nightly` · `updated_at` · `schema_version`)،
+- قسم مش من الأربعة.
+
+الرفض بيوقف الكتابة كلها — مفيش كتابة نص-نص، والملف بيفضل زي ما هو.
+
+```bash
+python3 scripts/write_state_sections.py --input payload.json          # كتابة
+python3 scripts/write_state_sections.py --input payload.json --dry-run # تحقق بس
+```
+
+```jsonc
+{
+  "writer": "agent-… (حارس السجل)",
+  "reason": "ليه بنكتب دلوقتي — جملة واحدة",
+  "sections": {
+    "current": {
+      "updated_at": "2026-12-21T15:00:00+02:00",
+      "note": "مين كتب القسم ده وليه",
+      "value": { /* محتوى القسم زي ما الصفحة بتقراه */ }
+    }
+  }
+}
+```
+
+كل كتابة بتتسجل في `meta.sections` (مين، إمتى، وليه). و`updated_at` بتاع الملف بيتحرك لأحدث `updated_at` بين الأقسام المكتوبة — عشان شريط «الحالة قديمة» يختفي لوحده أول ما يتحصل كتابة حقيقية، من غير ما حد يزوّق تاريخ.
