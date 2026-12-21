@@ -1,6 +1,6 @@
 {
- "schema_version": 1,
- "updated_at": "2026-12-10T19:27:49+02:00",
+ "schema_version": 2,
+ "updated_at": "2026-12-21T13:55:00+02:00",
  "channel": "زاد في دقيقة",
  "employees": [
   {
@@ -162,25 +162,42 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-21T00:19:19.562137+02:00",
-   "state_updated_at": "2026-12-10T19:27:49+02:00",
-   "state_age_hours": 244.9,
-   "stale": true,
+   "at": "2026-12-21T14:14:26.345037+02:00",
+   "state_updated_at": "2026-12-21T13:55:00+02:00",
+   "state_age_hours": 0.3,
+   "stale": false,
    "links": [
     {
-     "url": "https://www.tiktok.com/@zad_fi_daqqa/video/7717469135579516167",
-     "platform": "tiktok",
-     "status": "ok"
-    },
-    {
-     "url": "https://www.facebook.com/reel/1821481365791228/",
-     "platform": "facebook",
-     "status": "unchecked"
-    },
-    {
-     "url": "https://www.youtube.com/shorts/4m2fnd4eyzc",
      "platform": "youtube",
-     "status": "gone"
+     "handle": "@zad_fi_daqqa",
+     "url": "https://www.youtube.com/@zad_fi_daqqa",
+     "status": "ok",
+     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «صيام رجب: الأيام البيض ٢٢ و٢٣ و٢٤ ديسمبر (١٣–١٥ رجب) | أجر ص» 2026-12-20",
+     "checked_at": "2026-12-21T14:14:26.647291+02:00"
+    },
+    {
+     "platform": "tiktok",
+     "handle": "@zad_fi_daqqa",
+     "url": "https://www.tiktok.com/@zad_fi_daqqa",
+     "status": "ok",
+     "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
+     "checked_at": "2026-12-21T14:14:26.964448+02:00"
+    },
+    {
+     "platform": "facebook",
+     "handle": "zadfidaqiqa",
+     "url": "https://www.facebook.com/zadfidaqiqa",
+     "status": "ok",
+     "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
+     "checked_at": "2026-12-21T14:14:27.355142+02:00"
+    },
+    {
+     "platform": "instagram",
+     "handle": "zadfi_daqqa",
+     "url": "https://www.instagram.com/zadfi_daqqa/",
+     "status": "unknown",
+     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
+     "checked_at": "2026-12-21T14:14:27.758680+02:00"
     }
    ],
    "note": ""
@@ -287,13 +304,49 @@
    },
    {
     "date": "2026-12-21",
-    "at": "2026-12-21T00:19:19.562137+02:00",
-    "state_updated_at": "2026-12-10T19:27:49+02:00",
-    "state_age_hours": 244.9,
-    "stale": true,
-    "links_ok": 1,
-    "links_gone": 1
+    "at": "2026-12-21T14:14:26.345037+02:00",
+    "state_updated_at": "2026-12-21T13:55:00+02:00",
+    "state_age_hours": 0.3,
+    "stale": false,
+    "counts": [
+     344,
+     364,
+     191
+    ],
+    "accounts_ok": 3,
+    "accounts_gone": 0,
+    "accounts_unknown": 1
    }
   ]
+ },
+ "counts": {
+  "items": 344,
+  "decisions": 364,
+  "errors": 191,
+  "as_of": "2026-12-21T13:55:00+02:00",
+  "source": "islamweal012/Content-Creation-Infrastructure/Library/counts.md"
+ },
+ "source": {
+  "counts": {
+   "repo": "islamweal012/Content-Creation-Infrastructure",
+   "path": "Library/counts.md",
+   "url": "https://github.com/islamweal012/Content-Creation-Infrastructure/blob/main/Library/counts.md",
+   "sha": "368b5b1b796d039f02b0d1d39a496eadcd954f5a",
+   "committed_at": "2026-12-21T11:56:12Z",
+   "updated_at": "2026-12-21T13:55:00+02:00",
+   "updated_at_source": "Library/counts.md"
+  },
+  "youtube": {
+   "channel_id": "UCCCqVRkFmuMlJjIGqpQGr_A",
+   "url": "https://www.youtube.com/@zad_fi_daqqa",
+   "videos_in_feed": 15,
+   "latest_video": {
+    "id": "5kdPvo7pNkA",
+    "title": "صيام رجب: الأيام البيض ٢٢ و٢٣ و٢٤ ديسمبر (١٣–١٥ رجب) | أجر صيام الدهر",
+    "published": "2026-12-20T17:18:45+00:00",
+    "url": "https://www.youtube.com/watch?v=5kdPvo7pNkA"
+   }
+  },
+  "fetched_at": "2026-12-21T14:14:26.345037+02:00"
  }
 }
