@@ -29,6 +29,10 @@
     pending: { icon: '•', cls: 'pending' }
   };
 
+  var PLATFORM_LABEL = {
+    youtube: 'يوتيوب', tiktok: 'تيك توك', facebook: 'فيسبوك', instagram: 'إنستجرام'
+  };
+
   var QUEUE_LABEL = {
     drafting: 'بيتكتب', review: 'مراجعة', ready: 'جاهز',
     scheduled: 'مجدول', blocked: 'متوقف', published: 'نُشر'
@@ -400,6 +404,7 @@
     var links = arr(n.links).filter(isObj);
     var ok = links.filter(function (l) { return l.status === 'ok'; });
     var gone = links.filter(function (l) { return l.status === 'gone'; });
+    var unknown = links.filter(function (l) { return l.status === 'unknown'; });
 
     // عمر الحالة بيتحسب دلوقتي من updated_at، مش من الرقم اللي اتخزن وقت الفحص
     var ageH = null;
@@ -409,7 +414,8 @@
     var parts = ['آخر فحص ليلي: ' + fmtDate(n.at)];
     if (ageH !== null) parts.push('عمر الحالة: ' + (ageH < 1 ? 'أقل من ساعة' : ageH + ' ساعة'));
     else if (typeof n.state_age_hours === 'number') parts.push('عمر الحالة: ' + n.state_age_hours + ' ساعة');
-    if (links.length) parts.push('لينكات شغالة: ' + ok.length + ' من ' + links.length);
+    if (links.length) parts.push('حسابات شغالة: ' + ok.length + ' من ' + links.length);
+    if (unknown.length) parts.push('مش متأكد: ' + unknown.length);
     foot.textContent = parts.join(' · ');
 
     var staleNow = (ageH !== null && ageH > 30) || n.stale === true;
@@ -422,7 +428,12 @@
       banner.textContent = 'الحالة قديمة: آخر تحديث حقيقي للخط ' + rel(n.state_updated_at || data.updated_at) + '. الفحص الليلي شغال، بس مفيش حاجة جديدة مكتوبة — اللي فوق ده آخر حالة معروفة.';
     } else if (gone.length) {
       banner.hidden = false;
-      banner.textContent = 'لينك منشور مش شغال: ' + gone[0].url;
+      banner.textContent = 'حساب مش موجود: ' + gone[0].url;
+    } else if (unknown.length) {
+      banner.hidden = false;
+      banner.textContent = 'حسابات مش متأكد منها: ' + unknown.map(function (l) {
+        return PLATFORM_LABEL[l.platform] || str(l.platform) || '؟';
+      }).join(' · ') + ' — الفحص الليلي مش قادر يأكدها، فمش بنقول إنها شغالة.';
     }
   }
 
