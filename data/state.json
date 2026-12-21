@@ -162,9 +162,9 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-21T14:14:26.345037+02:00",
+   "at": "2026-12-21T14:17:29.480506+02:00",
    "state_updated_at": "2026-12-21T13:55:00+02:00",
-   "state_age_hours": 0.3,
+   "state_age_hours": 0.4,
    "stale": false,
    "links": [
     {
@@ -173,7 +173,7 @@
      "url": "https://www.youtube.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «صيام رجب: الأيام البيض ٢٢ و٢٣ و٢٤ ديسمبر (١٣–١٥ رجب) | أجر ص» 2026-12-20",
-     "checked_at": "2026-12-21T14:14:26.647291+02:00"
+     "checked_at": "2026-12-21T14:17:30.037705+02:00"
     },
     {
      "platform": "tiktok",
@@ -181,7 +181,7 @@
      "url": "https://www.tiktok.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-     "checked_at": "2026-12-21T14:14:26.964448+02:00"
+     "checked_at": "2026-12-21T14:17:30.250178+02:00"
     },
     {
      "platform": "facebook",
@@ -189,15 +189,15 @@
      "url": "https://www.facebook.com/zadfidaqiqa",
      "status": "ok",
      "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
-     "checked_at": "2026-12-21T14:14:27.355142+02:00"
+     "checked_at": "2026-12-21T14:17:30.633527+02:00"
     },
     {
      "platform": "instagram",
      "handle": "zadfi_daqqa",
      "url": "https://www.instagram.com/zadfi_daqqa/",
      "status": "unknown",
-     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-21T14:14:27.758680+02:00"
+     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 429) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
+     "checked_at": "2026-12-21T14:17:30.888314+02:00"
     }
    ],
    "note": ""
@@ -304,9 +304,9 @@
    },
    {
     "date": "2026-12-21",
-    "at": "2026-12-21T14:14:26.345037+02:00",
+    "at": "2026-12-21T14:17:29.480506+02:00",
     "state_updated_at": "2026-12-21T13:55:00+02:00",
-    "state_age_hours": 0.3,
+    "state_age_hours": 0.4,
     "stale": false,
     "counts": [
      344,
@@ -347,6 +347,6 @@
     "url": "https://www.youtube.com/watch?v=5kdPvo7pNkA"
    }
   },
-  "fetched_at": "2026-12-21T14:14:26.345037+02:00"
+  "fetched_at": "2026-12-21T14:17:29.480506+02:00"
  }
 }
