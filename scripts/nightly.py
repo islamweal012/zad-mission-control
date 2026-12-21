@@ -313,7 +313,7 @@ def build_state(old, counts, yt, accounts, now):
         "items": counts["items"],
         "decisions": counts["decisions"],
         "errors": counts["errors"],
-        "as_of": state["updated_at"],
+        "as_of": counts["updated_at"].isoformat() if counts["updated_at"] else now.isoformat(),
         "source": "%s/%s" % (CCI_REPO, CCI_PATH),
     }
 
