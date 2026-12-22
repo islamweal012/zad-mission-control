@@ -174,18 +174,18 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-22T00:16:42.679955+02:00",
+   "at": "2026-12-23T00:15:25.461489+02:00",
    "state_updated_at": "2026-12-21T15:38:00+02:00",
-   "state_age_hours": 8.6,
-   "stale": false,
+   "state_age_hours": 32.6,
+   "stale": true,
    "links": [
     {
      "platform": "youtube",
      "handle": "@zad_fi_daqqa",
      "url": "https://www.youtube.com/@zad_fi_daqqa",
      "status": "ok",
-     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «تربية الأبناء: الطفل اللي بيسكت… غالبًا مش لاقي حد يسمعه | ب» 2026-12-21",
-     "checked_at": "2026-12-22T00:16:43.141115+02:00"
+     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «كلمتان خفيفتان على اللسان ثقيلتان في الميزان» 2026-12-22",
+     "checked_at": "2026-12-23T00:15:25.955227+02:00"
     },
     {
      "platform": "tiktok",
@@ -193,15 +193,15 @@
      "url": "https://www.tiktok.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-     "checked_at": "2026-12-22T00:16:43.297157+02:00"
+     "checked_at": "2026-12-23T00:15:26.187888+02:00"
     },
     {
      "platform": "facebook",
      "handle": "zadfidaqiqa",
      "url": "https://www.facebook.com/zadfidaqiqa",
-     "status": "ok",
-     "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
-     "checked_at": "2026-12-22T00:16:43.546242+02:00"
+     "status": "unknown",
+     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
+     "checked_at": "2026-12-23T00:15:26.739325+02:00"
     },
     {
      "platform": "instagram",
@@ -209,7 +209,7 @@
      "url": "https://www.instagram.com/zadfi_daqqa/",
      "status": "unknown",
      "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 429) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-22T00:16:43.722945+02:00"
+     "checked_at": "2026-12-23T00:15:26.864475+02:00"
     }
    ],
    "note": ""
@@ -343,6 +343,21 @@
     "accounts_ok": 3,
     "accounts_gone": 0,
     "accounts_unknown": 1
+   },
+   {
+    "date": "2026-12-23",
+    "at": "2026-12-23T00:15:25.461489+02:00",
+    "state_updated_at": "2026-12-21T15:38:00+02:00",
+    "state_age_hours": 32.6,
+    "stale": true,
+    "counts": [
+     348,
+     434,
+     202
+    ],
+    "accounts_ok": 2,
+    "accounts_gone": 0,
+    "accounts_unknown": 2
    }
   ],
   "sections": {
@@ -378,9 +393,9 @@
  },
  "counts": {
   "items": 348,
-  "decisions": 395,
-  "errors": 193,
-  "as_of": "2026-12-21T23:47:00+02:00",
+  "decisions": 434,
+  "errors": 202,
+  "as_of": "2026-12-22T23:12:00+02:00",
   "source": "islamweal012/Content-Creation-Infrastructure/Library/counts.md"
  },
  "source": {
@@ -388,9 +403,9 @@
    "repo": "islamweal012/Content-Creation-Infrastructure",
    "path": "Library/counts.md",
    "url": "https://github.com/islamweal012/Content-Creation-Infrastructure/blob/main/Library/counts.md",
-   "sha": "4301f2c05e0d04d22c0a810d46a77405357e301b",
-   "committed_at": "2026-12-21T21:48:24Z",
-   "updated_at": "2026-12-21T23:47:00+02:00",
+   "sha": null,
+   "committed_at": null,
+   "updated_at": "2026-12-22T23:12:00+02:00",
    "updated_at_source": "Library/counts.md"
   },
   "youtube": {
@@ -398,12 +413,12 @@
    "url": "https://www.youtube.com/@zad_fi_daqqa",
    "videos_in_feed": 15,
    "latest_video": {
-    "id": "6QWC5Jb1_fw",
-    "title": "تربية الأبناء: الطفل اللي بيسكت… غالبًا مش لاقي حد يسمعه | بيت أمان ح١",
-    "published": "2026-12-21T19:00:17+00:00",
-    "url": "https://www.youtube.com/watch?v=6QWC5Jb1_fw"
+    "id": "iJleIVtSUnY",
+    "title": "كلمتان خفيفتان على اللسان ثقيلتان في الميزان",
+    "published": "2026-12-22T05:00:13+00:00",
+    "url": "https://www.youtube.com/watch?v=iJleIVtSUnY"
    }
   },
-  "fetched_at": "2026-12-22T00:16:42.679955+02:00"
+  "fetched_at": "2026-12-23T00:15:25.461489+02:00"
  }
 }
