@@ -174,9 +174,9 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-23T00:15:25.461489+02:00",
+   "at": "2026-12-24T00:14:51.839364+02:00",
    "state_updated_at": "2026-12-21T15:38:00+02:00",
-   "state_age_hours": 32.6,
+   "state_age_hours": 56.6,
    "stale": true,
    "links": [
     {
@@ -184,8 +184,8 @@
      "handle": "@zad_fi_daqqa",
      "url": "https://www.youtube.com/@zad_fi_daqqa",
      "status": "ok",
-     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «كلمتان خفيفتان على اللسان ثقيلتان في الميزان» 2026-12-22",
-     "checked_at": "2026-12-23T00:15:25.955227+02:00"
+     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «تربية الأبناء: الطفل اللي بيسكت… غالبًا مش لاقي حد يسمعه | ب» 2026-12-21",
+     "checked_at": "2026-12-24T00:14:52.325610+02:00"
     },
     {
      "platform": "tiktok",
@@ -193,15 +193,15 @@
      "url": "https://www.tiktok.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-     "checked_at": "2026-12-23T00:15:26.187888+02:00"
+     "checked_at": "2026-12-24T00:14:52.608231+02:00"
     },
     {
      "platform": "facebook",
      "handle": "zadfidaqiqa",
      "url": "https://www.facebook.com/zadfidaqiqa",
-     "status": "unknown",
-     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-23T00:15:26.739325+02:00"
+     "status": "ok",
+     "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
+     "checked_at": "2026-12-24T00:14:52.944379+02:00"
     },
     {
      "platform": "instagram",
@@ -209,21 +209,12 @@
      "url": "https://www.instagram.com/zadfi_daqqa/",
      "status": "unknown",
      "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 429) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-23T00:15:26.864475+02:00"
+     "checked_at": "2026-12-24T00:14:53.278537+02:00"
     }
    ],
    "note": ""
   },
   "history": [
-   {
-    "date": "2026-12-10",
-    "at": "2026-12-10T11:22:41.786602+02:00",
-    "state_updated_at": "2026-12-10T09:15:00+02:00",
-    "state_age_hours": 2.1,
-    "stale": false,
-    "links_ok": 2,
-    "links_gone": 0
-   },
    {
     "date": "2026-12-11",
     "at": "2026-12-11T00:52:17.156621+02:00",
@@ -358,6 +349,21 @@
     "accounts_ok": 2,
     "accounts_gone": 0,
     "accounts_unknown": 2
+   },
+   {
+    "date": "2026-12-24",
+    "at": "2026-12-24T00:14:51.839364+02:00",
+    "state_updated_at": "2026-12-21T15:38:00+02:00",
+    "state_age_hours": 56.6,
+    "stale": true,
+    "counts": [
+     348,
+     446,
+     203
+    ],
+    "accounts_ok": 3,
+    "accounts_gone": 0,
+    "accounts_unknown": 1
    }
   ],
   "sections": {
@@ -393,9 +399,9 @@
  },
  "counts": {
   "items": 348,
-  "decisions": 434,
-  "errors": 202,
-  "as_of": "2026-12-22T23:12:00+02:00",
+  "decisions": 446,
+  "errors": 203,
+  "as_of": "2026-12-23T23:41:00+02:00",
   "source": "islamweal012/Content-Creation-Infrastructure/Library/counts.md"
  },
  "source": {
@@ -403,9 +409,9 @@
    "repo": "islamweal012/Content-Creation-Infrastructure",
    "path": "Library/counts.md",
    "url": "https://github.com/islamweal012/Content-Creation-Infrastructure/blob/main/Library/counts.md",
-   "sha": null,
-   "committed_at": null,
-   "updated_at": "2026-12-22T23:12:00+02:00",
+   "sha": "f5146e29adcaa45921f9f9c49a33c591e369780e",
+   "committed_at": "2026-12-23T21:42:34Z",
+   "updated_at": "2026-12-23T23:41:00+02:00",
    "updated_at_source": "Library/counts.md"
   },
   "youtube": {
@@ -413,12 +419,12 @@
    "url": "https://www.youtube.com/@zad_fi_daqqa",
    "videos_in_feed": 15,
    "latest_video": {
-    "id": "iJleIVtSUnY",
-    "title": "كلمتان خفيفتان على اللسان ثقيلتان في الميزان",
-    "published": "2026-12-22T05:00:13+00:00",
-    "url": "https://www.youtube.com/watch?v=iJleIVtSUnY"
+    "id": "6QWC5Jb1_fw",
+    "title": "تربية الأبناء: الطفل اللي بيسكت… غالبًا مش لاقي حد يسمعه | بيت أمان ح١",
+    "published": "2026-12-21T19:00:17+00:00",
+    "url": "https://www.youtube.com/watch?v=6QWC5Jb1_fw"
    }
   },
-  "fetched_at": "2026-12-23T00:15:25.461489+02:00"
+  "fetched_at": "2026-12-24T00:14:51.839364+02:00"
  }
 }
