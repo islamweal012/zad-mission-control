@@ -1,15 +1,15 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-25T00:13:27.425737+02:00",
+ "generated_at": "2026-12-26T00:12:03.138513+02:00",
  "state_exists": true,
  "state_updated_at": "2026-12-24T17:52:09+02:00",
- "state_age_hours": 6.4,
- "stale": false,
+ "state_age_hours": 30.3,
+ "stale": true,
  "counts": {
-  "items": 348,
-  "decisions": 448,
+  "items": 349,
+  "decisions": 503,
   "errors": 203,
-  "as_of": "2026-12-24T05:23:00+02:00",
+  "as_of": "2026-12-25T22:44:00+02:00",
   "source": "islamweal012/Content-Creation-Infrastructure/Library/counts.md"
  },
  "accounts": [
@@ -19,7 +19,7 @@
    "url": "https://www.youtube.com/@zad_fi_daqqa",
    "status": "ok",
    "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «تربية الأبناء: الطفل اللي بيسكت… غالبًا مش لاقي حد يسمعه | ب» 2026-12-21",
-   "checked_at": "2026-12-25T00:13:28.131508+02:00"
+   "checked_at": "2026-12-26T00:12:03.616528+02:00"
   },
   {
    "platform": "tiktok",
@@ -27,7 +27,7 @@
    "url": "https://www.tiktok.com/@zad_fi_daqqa",
    "status": "ok",
    "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-   "checked_at": "2026-12-25T00:13:28.396747+02:00"
+   "checked_at": "2026-12-26T00:12:03.780591+02:00"
   },
   {
    "platform": "facebook",
@@ -35,15 +35,15 @@
    "url": "https://www.facebook.com/zadfidaqiqa",
    "status": "ok",
    "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
-   "checked_at": "2026-12-25T00:13:28.632825+02:00"
+   "checked_at": "2026-12-26T00:12:04.075886+02:00"
   },
   {
    "platform": "instagram",
    "handle": "zadfi_daqqa",
    "url": "https://www.instagram.com/zadfi_daqqa/",
    "status": "unknown",
-   "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 429) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-   "checked_at": "2026-12-25T00:13:28.916147+02:00"
+   "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
+   "checked_at": "2026-12-26T00:12:04.487447+02:00"
   }
  ],
  "links": [
@@ -53,7 +53,7 @@
    "url": "https://www.youtube.com/@zad_fi_daqqa",
    "status": "ok",
    "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «تربية الأبناء: الطفل اللي بيسكت… غالبًا مش لاقي حد يسمعه | ب» 2026-12-21",
-   "checked_at": "2026-12-25T00:13:28.131508+02:00"
+   "checked_at": "2026-12-26T00:12:03.616528+02:00"
   },
   {
    "platform": "tiktok",
@@ -61,7 +61,7 @@
    "url": "https://www.tiktok.com/@zad_fi_daqqa",
    "status": "ok",
    "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-   "checked_at": "2026-12-25T00:13:28.396747+02:00"
+   "checked_at": "2026-12-26T00:12:03.780591+02:00"
   },
   {
    "platform": "facebook",
@@ -69,15 +69,15 @@
    "url": "https://www.facebook.com/zadfidaqiqa",
    "status": "ok",
    "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
-   "checked_at": "2026-12-25T00:13:28.632825+02:00"
+   "checked_at": "2026-12-26T00:12:04.075886+02:00"
   },
   {
    "platform": "instagram",
    "handle": "zadfi_daqqa",
    "url": "https://www.instagram.com/zadfi_daqqa/",
    "status": "unknown",
-   "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 429) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-   "checked_at": "2026-12-25T00:13:28.916147+02:00"
+   "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
+   "checked_at": "2026-12-26T00:12:04.487447+02:00"
   }
  ],
  "note": ""
