@@ -180,9 +180,9 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-27T00:06:21.209659+02:00",
+   "at": "2026-12-28T00:07:22.045713+02:00",
    "state_updated_at": "2026-12-24T17:52:09+02:00",
-   "state_age_hours": 54.2,
+   "state_age_hours": 78.3,
    "stale": true,
    "links": [
     {
@@ -191,7 +191,7 @@
      "url": "https://www.youtube.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «سمير مصطفى: الحجاب كده | إيه أول حاجة هتقولها لبنتك عن الستر» 2026-12-26",
-     "checked_at": "2026-12-27T00:06:21.801194+02:00"
+     "checked_at": "2026-12-28T00:07:22.892443+02:00"
     },
     {
      "platform": "tiktok",
@@ -199,7 +199,7 @@
      "url": "https://www.tiktok.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-     "checked_at": "2026-12-27T00:06:22.016568+02:00"
+     "checked_at": "2026-12-28T00:07:23.160808+02:00"
     },
     {
      "platform": "facebook",
@@ -207,7 +207,7 @@
      "url": "https://www.facebook.com/zadfidaqiqa",
      "status": "ok",
      "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
-     "checked_at": "2026-12-27T00:06:22.272826+02:00"
+     "checked_at": "2026-12-28T00:07:23.466231+02:00"
     },
     {
      "platform": "instagram",
@@ -215,21 +215,12 @@
      "url": "https://www.instagram.com/zadfi_daqqa/",
      "status": "unknown",
      "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 429) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-27T00:06:22.713766+02:00"
+     "checked_at": "2026-12-28T00:07:23.726265+02:00"
     }
    ],
    "note": ""
   },
   "history": [
-   {
-    "date": "2026-12-14",
-    "at": "2026-12-14T00:39:31.811983+02:00",
-    "state_updated_at": "2026-12-10T19:27:49+02:00",
-    "state_age_hours": 77.2,
-    "stale": true,
-    "links_ok": 1,
-    "links_gone": 1
-   },
    {
     "date": "2026-12-15",
     "at": "2026-12-15T00:50:34.434890+02:00",
@@ -388,6 +379,21 @@
     "accounts_ok": 3,
     "accounts_gone": 0,
     "accounts_unknown": 1
+   },
+   {
+    "date": "2026-12-28",
+    "at": "2026-12-28T00:07:22.045713+02:00",
+    "state_updated_at": "2026-12-24T17:52:09+02:00",
+    "state_age_hours": 78.3,
+    "stale": true,
+    "counts": [
+     349,
+     521,
+     205
+    ],
+    "accounts_ok": 3,
+    "accounts_gone": 0,
+    "accounts_unknown": 1
    }
   ],
   "sections": {
@@ -449,6 +455,6 @@
     "url": "https://www.youtube.com/watch?v=tQBtsutZzdA"
    }
   },
-  "fetched_at": "2026-12-27T00:06:21.209659+02:00"
+  "fetched_at": "2026-12-28T00:07:22.045713+02:00"
  }
 }
