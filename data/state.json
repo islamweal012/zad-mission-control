@@ -180,9 +180,9 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-29T00:14:53.419949+02:00",
+   "at": "2026-12-30T00:12:22.549355+02:00",
    "state_updated_at": "2026-12-24T17:52:09+02:00",
-   "state_age_hours": 102.4,
+   "state_age_hours": 126.3,
    "stale": true,
    "links": [
     {
@@ -190,8 +190,8 @@
      "handle": "@zad_fi_daqqa",
      "url": "https://www.youtube.com/@zad_fi_daqqa",
      "status": "ok",
-     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «حاجتين في إيدك أغلى من الفلوس — وإنت بتخسرهم كل يوم» 2026-12-28",
-     "checked_at": "2026-12-29T00:14:55.282827+02:00"
+     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «فات نص رجب؟ ذكر مائة مرة يثبتك قبل رمضان» 2026-12-29",
+     "checked_at": "2026-12-30T00:12:23.079311+02:00"
     },
     {
      "platform": "tiktok",
@@ -199,7 +199,7 @@
      "url": "https://www.tiktok.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-     "checked_at": "2026-12-29T00:14:55.540668+02:00"
+     "checked_at": "2026-12-30T00:12:23.274728+02:00"
     },
     {
      "platform": "facebook",
@@ -207,7 +207,7 @@
      "url": "https://www.facebook.com/zadfidaqiqa",
      "status": "ok",
      "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
-     "checked_at": "2026-12-29T00:14:56.039148+02:00"
+     "checked_at": "2026-12-30T00:12:23.516890+02:00"
     },
     {
      "platform": "instagram",
@@ -215,21 +215,12 @@
      "url": "https://www.instagram.com/zadfi_daqqa/",
      "status": "unknown",
      "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 429) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-29T00:14:56.407989+02:00"
+     "checked_at": "2026-12-30T00:12:23.705013+02:00"
     }
    ],
    "note": ""
   },
   "history": [
-   {
-    "date": "2026-12-16",
-    "at": "2026-12-16T00:50:00.474437+02:00",
-    "state_updated_at": "2026-12-10T19:27:49+02:00",
-    "state_age_hours": 125.4,
-    "stale": true,
-    "links_ok": 1,
-    "links_gone": 1
-   },
    {
     "date": "2026-12-17",
     "at": "2026-12-17T00:13:49.245341+02:00",
@@ -400,6 +391,21 @@
     "accounts_ok": 3,
     "accounts_gone": 0,
     "accounts_unknown": 1
+   },
+   {
+    "date": "2026-12-30",
+    "at": "2026-12-30T00:12:22.549355+02:00",
+    "state_updated_at": "2026-12-24T17:52:09+02:00",
+    "state_age_hours": 126.3,
+    "stale": true,
+    "counts": [
+     349,
+     524,
+     205
+    ],
+    "accounts_ok": 3,
+    "accounts_gone": 0,
+    "accounts_unknown": 1
    }
   ],
   "sections": {
@@ -445,8 +451,8 @@
    "repo": "islamweal012/Content-Creation-Infrastructure",
    "path": "Library/counts.md",
    "url": "https://github.com/islamweal012/Content-Creation-Infrastructure/blob/main/Library/counts.md",
-   "sha": "cf05ed7611a736b2234a2b932aadb1a76dbda27e",
-   "committed_at": "2026-12-28T07:29:10Z",
+   "sha": null,
+   "committed_at": null,
    "updated_at": "2026-12-28T09:28:00+02:00",
    "updated_at_source": "Library/counts.md"
   },
@@ -455,12 +461,12 @@
    "url": "https://www.youtube.com/@zad_fi_daqqa",
    "videos_in_feed": 15,
    "latest_video": {
-    "id": "laEStUJ7saw",
-    "title": "حاجتين في إيدك أغلى من الفلوس — وإنت بتخسرهم كل يوم",
-    "published": "2026-12-28T05:00:35+00:00",
-    "url": "https://www.youtube.com/watch?v=laEStUJ7saw"
+    "id": "G1H8eV7Yi9s",
+    "title": "فات نص رجب؟ ذكر مائة مرة يثبتك قبل رمضان",
+    "published": "2026-12-29T17:18:15+00:00",
+    "url": "https://www.youtube.com/watch?v=G1H8eV7Yi9s"
    }
   },
-  "fetched_at": "2026-12-29T00:14:53.419949+02:00"
+  "fetched_at": "2026-12-30T00:12:22.549355+02:00"
  }
 }
