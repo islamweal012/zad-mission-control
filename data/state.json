@@ -180,9 +180,9 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-30T00:12:22.549355+02:00",
+   "at": "2026-12-31T01:46:45.146656+02:00",
    "state_updated_at": "2026-12-24T17:52:09+02:00",
-   "state_age_hours": 126.3,
+   "state_age_hours": 151.9,
    "stale": true,
    "links": [
     {
@@ -190,8 +190,8 @@
      "handle": "@zad_fi_daqqa",
      "url": "https://www.youtube.com/@zad_fi_daqqa",
      "status": "ok",
-     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «فات نص رجب؟ ذكر مائة مرة يثبتك قبل رمضان» 2026-12-29",
-     "checked_at": "2026-12-30T00:12:23.079311+02:00"
+     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «ليلة رأس السنة | خليها ليلة عبادة مش ليلة معصية» 2026-12-30",
+     "checked_at": "2026-12-31T01:46:46.531681+02:00"
     },
     {
      "platform": "tiktok",
@@ -199,15 +199,15 @@
      "url": "https://www.tiktok.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-     "checked_at": "2026-12-30T00:12:23.274728+02:00"
+     "checked_at": "2026-12-31T01:46:46.651685+02:00"
     },
     {
      "platform": "facebook",
      "handle": "zadfidaqiqa",
      "url": "https://www.facebook.com/zadfidaqiqa",
-     "status": "ok",
-     "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
-     "checked_at": "2026-12-30T00:12:23.516890+02:00"
+     "status": "unknown",
+     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
+     "checked_at": "2026-12-31T01:46:47.087398+02:00"
     },
     {
      "platform": "instagram",
@@ -215,21 +215,12 @@
      "url": "https://www.instagram.com/zadfi_daqqa/",
      "status": "unknown",
      "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 429) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-30T00:12:23.705013+02:00"
+     "checked_at": "2026-12-31T01:46:47.212202+02:00"
     }
    ],
    "note": ""
   },
   "history": [
-   {
-    "date": "2026-12-17",
-    "at": "2026-12-17T00:13:49.245341+02:00",
-    "state_updated_at": "2026-12-10T19:27:49+02:00",
-    "state_age_hours": 148.8,
-    "stale": true,
-    "links_ok": 1,
-    "links_gone": 1
-   },
    {
     "date": "2026-12-18",
     "at": "2026-12-18T00:10:19.337699+02:00",
@@ -406,6 +397,21 @@
     "accounts_ok": 3,
     "accounts_gone": 0,
     "accounts_unknown": 1
+   },
+   {
+    "date": "2026-12-31",
+    "at": "2026-12-31T01:46:45.146656+02:00",
+    "state_updated_at": "2026-12-24T17:52:09+02:00",
+    "state_age_hours": 151.9,
+    "stale": true,
+    "counts": [
+     349,
+     524,
+     205
+    ],
+    "accounts_ok": 2,
+    "accounts_gone": 0,
+    "accounts_unknown": 2
    }
   ],
   "sections": {
@@ -451,8 +457,8 @@
    "repo": "islamweal012/Content-Creation-Infrastructure",
    "path": "Library/counts.md",
    "url": "https://github.com/islamweal012/Content-Creation-Infrastructure/blob/main/Library/counts.md",
-   "sha": null,
-   "committed_at": null,
+   "sha": "cf05ed7611a736b2234a2b932aadb1a76dbda27e",
+   "committed_at": "2026-12-28T07:29:10Z",
    "updated_at": "2026-12-28T09:28:00+02:00",
    "updated_at_source": "Library/counts.md"
   },
@@ -461,12 +467,12 @@
    "url": "https://www.youtube.com/@zad_fi_daqqa",
    "videos_in_feed": 15,
    "latest_video": {
-    "id": "G1H8eV7Yi9s",
-    "title": "فات نص رجب؟ ذكر مائة مرة يثبتك قبل رمضان",
-    "published": "2026-12-29T17:18:15+00:00",
-    "url": "https://www.youtube.com/watch?v=G1H8eV7Yi9s"
+    "id": "g_p1e0Kc3Js",
+    "title": "ليلة رأس السنة | خليها ليلة عبادة مش ليلة معصية",
+    "published": "2026-12-30T17:00:01+00:00",
+    "url": "https://www.youtube.com/watch?v=g_p1e0Kc3Js"
    }
   },
-  "fetched_at": "2026-12-30T00:12:22.549355+02:00"
+  "fetched_at": "2026-12-31T01:46:45.146656+02:00"
  }
 }
