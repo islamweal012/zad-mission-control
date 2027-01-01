@@ -180,9 +180,9 @@
  ],
  "meta": {
   "nightly": {
-   "at": "2026-12-31T01:46:45.146656+02:00",
+   "at": "2027-01-01T04:05:00.629724+02:00",
    "state_updated_at": "2026-12-24T17:52:09+02:00",
-   "state_age_hours": 151.9,
+   "state_age_hours": 178.2,
    "stale": true,
    "links": [
     {
@@ -190,8 +190,8 @@
      "handle": "@zad_fi_daqqa",
      "url": "https://www.youtube.com/@zad_fi_daqqa",
      "status": "ok",
-     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «ليلة رأس السنة | خليها ليلة عبادة مش ليلة معصية» 2026-12-30",
-     "checked_at": "2026-12-31T01:46:46.531681+02:00"
+     "detail": "القناة شغالة · 15 فيديو في الفيد · آخر فيديو «فاضل دقيقة على السنة الجديدة… داخلها بإيه؟ | ١١:٥٩» 2026-12-31",
+     "checked_at": "2027-01-01T04:05:02.042828+02:00"
     },
     {
      "platform": "tiktok",
@@ -199,37 +199,28 @@
      "url": "https://www.tiktok.com/@zad_fi_daqqa",
      "status": "ok",
      "detail": "الحساب موجود · الاسم اللي راجع من تيك توك: زاد في دقيقة",
-     "checked_at": "2026-12-31T01:46:46.651685+02:00"
+     "checked_at": "2027-01-01T04:05:02.254236+02:00"
     },
     {
      "platform": "facebook",
      "handle": "zadfidaqiqa",
      "url": "https://www.facebook.com/zadfidaqiqa",
-     "status": "unknown",
-     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-31T01:46:47.087398+02:00"
+     "status": "ok",
+     "detail": "الصفحة فتحت وفيها اسم الحساب «زاد في دقيقة»",
+     "checked_at": "2027-01-01T04:05:03.033825+02:00"
     },
     {
      "platform": "instagram",
      "handle": "zadfi_daqqa",
      "url": "https://www.instagram.com/zadfi_daqqa/",
      "status": "unknown",
-     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 429) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
-     "checked_at": "2026-12-31T01:46:47.212202+02:00"
+     "detail": "المنصة حوّلت لصفحة تسجيل دخول (HTTP 200) — الفحص الآلي مش قادر يشوف الحساب من غير جلسة",
+     "checked_at": "2027-01-01T04:05:04.015452+02:00"
     }
    ],
    "note": ""
   },
   "history": [
-   {
-    "date": "2026-12-18",
-    "at": "2026-12-18T00:10:19.337699+02:00",
-    "state_updated_at": "2026-12-10T19:27:49+02:00",
-    "state_age_hours": 172.7,
-    "stale": true,
-    "links_ok": 1,
-    "links_gone": 1
-   },
    {
     "date": "2026-12-19",
     "at": "2026-12-19T00:07:44.131028+02:00",
@@ -412,6 +403,21 @@
     "accounts_ok": 2,
     "accounts_gone": 0,
     "accounts_unknown": 2
+   },
+   {
+    "date": "2027-01-01",
+    "at": "2027-01-01T04:05:00.629724+02:00",
+    "state_updated_at": "2026-12-24T17:52:09+02:00",
+    "state_age_hours": 178.2,
+    "stale": true,
+    "counts": [
+     349,
+     524,
+     205
+    ],
+    "accounts_ok": 3,
+    "accounts_gone": 0,
+    "accounts_unknown": 1
    }
   ],
   "sections": {
@@ -467,12 +473,12 @@
    "url": "https://www.youtube.com/@zad_fi_daqqa",
    "videos_in_feed": 15,
    "latest_video": {
-    "id": "g_p1e0Kc3Js",
-    "title": "ليلة رأس السنة | خليها ليلة عبادة مش ليلة معصية",
-    "published": "2026-12-30T17:00:01+00:00",
-    "url": "https://www.youtube.com/watch?v=g_p1e0Kc3Js"
+    "id": "C7SvPA04b8M",
+    "title": "فاضل دقيقة على السنة الجديدة… داخلها بإيه؟ | ١١:٥٩",
+    "published": "2026-12-31T19:00:21+00:00",
+    "url": "https://www.youtube.com/watch?v=C7SvPA04b8M"
    }
   },
-  "fetched_at": "2026-12-31T01:46:45.146656+02:00"
+  "fetched_at": "2027-01-01T04:05:00.629724+02:00"
  }
 }
